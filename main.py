@@ -22,6 +22,8 @@ def check_thesis(text):
         raise ValueError("thesis must be one trimmed line")
     if len(text) > MAX_CHARS:
         raise ValueError(f"thesis is {len(text)} chars, gate is {MAX_CHARS}")
+    if "2027" not in text:
+        raise ValueError("thesis must name the deadline year")
     return text
 
 
